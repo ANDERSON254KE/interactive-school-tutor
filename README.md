@@ -1,5 +1,6 @@
 # Yandex Interactive Tutor
-
+(inspired by notebook lm )
+feel free to add more details to the project ..Have fun ->
 This project is an interactive tutor application that uses the Groq API to provide informative and engaging responses to user queries. The application loads documents from a specified folder and uses them to enhance the chat experience.
 
 ## Features
