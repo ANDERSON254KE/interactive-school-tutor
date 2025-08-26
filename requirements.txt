@@ -3,3 +3,7 @@ python-docx
 openpyxl
 python-pptx
 PyMuPDF
+groq
+python-dotenv
+pandas
+
